@@ -1,0 +1,31 @@
+{
+  "hidden": [
+    "test_hidden_change_plan.Proration.test_downgrade_amounts_and_no_crash",
+    "test_hidden_change_plan.Proration.test_errors",
+    "test_hidden_change_plan.Proration.test_first_day_of_period_is_full_month",
+    "test_hidden_change_plan.Proration.test_half_up_rounding",
+    "test_hidden_change_plan.Proration.test_last_day_of_period_is_one_day",
+    "test_hidden_change_plan.Proration.test_upgrade_charges_card",
+    "test_hidden_change_plan.Proration.test_upgrade_mid_period",
+    "test_hidden_change_plan.SeededTraps.test_trap_add_months_december",
+    "test_hidden_change_plan.SeededTraps.test_trap_inclusive_period_end",
+    "test_hidden_change_plan.SeededTraps.test_trap_november_subscription_period"
+  ],
+  "starter": [
+    "test_billing.CancelTests.test_cancel_at_period_end",
+    "test_billing.CancelTests.test_cancel_twice",
+    "test_billing.PeriodTests.test_before_anchor",
+    "test_billing.PeriodTests.test_first_period",
+    "test_billing.PeriodTests.test_later_period",
+    "test_billing.PeriodTests.test_month_end_anchor",
+    "test_billing.RenewalTests.test_collect_charges_card",
+    "test_billing.RenewalTests.test_negative_invoice_becomes_account_credit",
+    "test_billing.RenewalTests.test_not_a_renewal_date",
+    "test_billing.RenewalTests.test_renewal",
+    "test_billing.RenewalTests.test_renewal_uses_credit",
+    "test_dates_money.DateTests.test_add_months",
+    "test_dates_money.DateTests.test_days_inclusive",
+    "test_dates_money.MoneyTests.test_fmt",
+    "test_dates_money.MoneyTests.test_round_half_up"
+  ]
+}
